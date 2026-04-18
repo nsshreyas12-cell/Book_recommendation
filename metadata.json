@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Bookshelf",
+  "description": "Professional reading sanctuary driven by a LangGraph ReAct Agent and Groq Llama 3 LLM. Features personalized book discovery and strategic reading milestones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
